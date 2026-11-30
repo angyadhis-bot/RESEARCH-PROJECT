@@ -18,7 +18,7 @@ This repository contains reproducibility materials for the study comparing the l
 | Ripple-carry adder | 12 gate levels | C6 |
 | Carry-lookahead adder | 9 gate levels | C6 |
 
-These are the measurements reported for the specific CircuitVerse implementations shown in the included diagrams.
+These measurements apply to the specific CircuitVerse implementations shown in the included diagrams.
 
 ## Files
 
@@ -37,4 +37,4 @@ These are the measurements reported for the specific CircuitVerse implementation
 
 The six tests include zero, a single-bit sum, alternating patterns, and long carry-chain cases. They are selected checks, not an exhaustive test of all 4,096 operand pairs.
 
-CircuitVerse project URLs: not included in the materials available for this repository. The diagrams are included as visual evidence.
+CircuitVerse project URLs are not included in the materials available here; the diagrams are provided as visual evidence.
